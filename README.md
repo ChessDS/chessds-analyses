@@ -2,6 +2,15 @@
 
 Analyzed games and data behind analyses on [chessds.com](https://chessds.com). Each release holds the files of one analysis.
 
+## World Rapid and Blitz 2026: model comparison
+
+Release [`world-rapid-blitz-2026`](https://github.com/ChessDS/chessds-analyses/releases/tag/world-rapid-blitz-2026): forecasts of every move and result by the chessds.com site models, [ChessDS CHOMP](https://github.com/ChessDS/chessds-chomp) 1.1 and 1, HumanFish and [Toby 2](https://github.com/Yosha87/Toby), on the same games and positions.
+
+- [`world-rapid-2026.zip`](https://github.com/ChessDS/chessds-analyses/releases/download/world-rapid-blitz-2026/world-rapid-2026.zip): the World Rapid and Women's World Rapid Championships, December 26–28, 2026; 2,287 games, 230,642 scored positions.
+- [`world-blitz-2026-day-1.zip`](https://github.com/ChessDS/chessds-analyses/releases/download/world-rapid-blitz-2026/world-blitz-2026-day-1.zip): the first day of the World Blitz and Women's World Blitz Championships, December 29, 2026; 2,268 games, 220,975 scored positions. The rest of the event will be added.
+
+Each zip holds the games with clocks, every model's forecasts, the score tables with intervals, the charts and `check.py`, which recomputes the scores. The games come from the event's Lichess broadcast (CC BY-SA 4.0); the forecasts and scores are CC BY 4.0.
+
 ## AI Chess Championship Qualifiers 2026
 
 Release [`ai-chess-championship-qualifiers-2026`](https://github.com/ChessDS/chessds-analyses/releases/tag/ai-chess-championship-qualifiers-2026): the 20 qualifier games of the [AI Chess Championship](https://aichesschampionship.com), played December 20–21, 2026 at 90+30, analyzed by ChessDS, in one PGN file. Event page: [chessds.com](https://chessds.com/event/AI%20Chess%20Championship%20Qualifiers%202026).
