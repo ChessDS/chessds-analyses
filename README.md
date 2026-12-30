@@ -15,4 +15,13 @@ Each move carries:
 
 Each game's headers carry `WhiteXPA` and `BlackXPA` (per move, with the game's total in parentheses) and, for a side with at least 20 scored moves, `WhiteXPAR` and `BlackXPAR`. XPAR: play quality compared to a modern human GM, on mid-2000s Elo scale.
 
+### The data files
+
+Every value is the one chessds.com stores and shows; nothing is recomputed for the release. `decision_ply` is the position a move is chosen in (0 = White's first move) and joins the three tables.
+
+- `…-games-json.zip`: each game's full analysis as the site serves it (`/api/game/<id>`): every position with its evaluation, result chances (`wdl`: the Player-aware view, from the players' records; `wdl_unaware`: the default view) and the analyzed candidates with their chance to be played, evaluation and result chances.
+- `…-moves.csv`: one row per move: the move; `organizer_seconds` and `organizer_preset` from the organizer's own move file (seconds spent; an opening move set by the organizer); the evaluation after the move (`eval_cp` in centipawns from White's side, `eval_mate`, `eval_depth`); the result chances after it (`white_win`, `draw`, `black_win`, default view); the move's symbol; and `expected_loss`, `actual_loss` and `xpa`, in percentage points of expected score. Expected loss: predicted percentage points of expected score lost for a modern GM compared with the best move. `actual_loss`: what the move played lost, in the same units. `xpa` is expected loss minus actual loss. A move that XPA does not score (one legal move, or no counted candidate) has these three empty.
+- `…-candidates.csv`: the analyzed candidates of each decision position: `move_prob`, the chance a human player makes the move by the ChessDS display model; the evaluation and result chances after it, in the default view and the Player-aware one; `played`.
+- `…-legal_moves.csv`: every legal move of each decision position: `move_prob_display` (the display model's chance to be played), `move_prob_xpa` (the chance the XPA model gives, which expected loss is computed from), `eval_cp_depth10` (a depth-10 evaluation) and `policy_prob` (the policy network's prior); `played`.
+
 The games come from [aichesschampionship.com](https://aichesschampionship.com), where they are published with replays and the organizer's own data.
