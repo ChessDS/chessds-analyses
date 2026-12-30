@@ -11,6 +11,22 @@ Release [`world-rapid-blitz-2026`](https://github.com/ChessDS/chessds-analyses/r
 
 Each zip holds the games with clocks, every model's forecasts, the score tables with intervals, the charts and `check.py`, which recomputes the scores. The games come from the event's Lichess broadcast (CC BY-SA 4.0); the forecasts and scores are CC BY 4.0.
 
+### World Rapid 2026, open: the top 20 finishers' moves
+
+How often the move played was the model's first choice (top 1) or among its first three (top 3), on the 9,841 moves the top 20 finishers played from their 11th move on, in positions with more than one legal move.
+
+| Model | Top 1 ↑ | Top 3 ↑ |
+|---|---:|---:|
+| CHOMP 1.1 | 68.68% (6,759) | 92.38% (9,091) |
+| CHOMP 1 | 68.60% (6,751) | 92.26% (9,079) |
+| ChessDS site model | 68.43% (6,734) | 92.16% (9,069) |
+| Toby 2 Standard, no clocks | 67.62% (6,654) | 91.76% (9,030) |
+| Toby 2 Standard, with clocks | 67.60% (6,653) | 91.91% (9,045) |
+| HumanFish, no clocks | 66.04% (6,499) | 90.81% (8,937) |
+| HumanFish, with clocks | 65.88% (6,483) | 90.87% (8,943) |
+
+Places come from the games: points, then Buchholz cut 1. On top 1, the gaps between CHOMP 1.1, CHOMP 1 and the site model are inside their 95% intervals. [`world-rapid-2026-top20.csv`](https://github.com/ChessDS/chessds-analyses/releases/download/world-rapid-blitz-2026/world-rapid-2026-top20.csv) has the scores with intervals; [`world-rapid-2026-top20.py`](https://github.com/ChessDS/chessds-analyses/releases/download/world-rapid-blitz-2026/world-rapid-2026-top20.py) lists the players and recomputes everything from `world-rapid-2026.zip`.
+
 ## AI Chess Championship Qualifiers 2026
 
 Release [`ai-chess-championship-qualifiers-2026`](https://github.com/ChessDS/chessds-analyses/releases/tag/ai-chess-championship-qualifiers-2026): the 20 qualifier games of the [AI Chess Championship](https://aichesschampionship.com), played December 20–21, 2026 at 90+30, analyzed by ChessDS, in one PGN file. Event page: [chessds.com](https://chessds.com/event/AI%20Chess%20Championship%20Qualifiers%202026).
