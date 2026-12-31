@@ -7,25 +7,10 @@ Analyzed games and data behind analyses on [chessds.com](https://chessds.com). E
 Release [`world-rapid-blitz-2026`](https://github.com/ChessDS/chessds-analyses/releases/tag/world-rapid-blitz-2026): forecasts of every move and result by the chessds.com site models, [ChessDS CHOMP](https://github.com/ChessDS/chessds-chomp) 1.1 and 1, HumanFish and [Toby 2](https://github.com/Yosha87/Toby), on the same games and positions.
 
 - [`world-rapid-2026.zip`](https://github.com/ChessDS/chessds-analyses/releases/download/world-rapid-blitz-2026/world-rapid-2026.zip): the World Rapid and Women's World Rapid Championships, December 26–28, 2026; 2,287 games, 230,642 scored positions.
-- [`world-blitz-2026-day-1.zip`](https://github.com/ChessDS/chessds-analyses/releases/download/world-rapid-blitz-2026/world-blitz-2026-day-1.zip): the first day of the World Blitz and Women's World Blitz Championships, December 29, 2026; 2,268 games, 220,975 scored positions. The rest of the event will be added.
+- [`world-blitz-2026.zip`](https://github.com/ChessDS/chessds-analyses/releases/download/world-rapid-blitz-2026/world-blitz-2026.zip): the World Blitz and Women's World Blitz Championships with their knockouts, December 29–30, 2026; 3,346 games, 327,008 scored positions.
+- [`world-rapid-blitz-2026-scores.csv`](https://github.com/ChessDS/chessds-analyses/releases/download/world-rapid-blitz-2026/world-rapid-blitz-2026-scores.csv): every score in one table, for each time control and each of the four events; [`world-rapid-blitz-2026-differences.csv`](https://github.com/ChessDS/chessds-analyses/releases/download/world-rapid-blitz-2026/world-rapid-blitz-2026-differences.csv): the gaps between models, with 95% intervals.
 
-Each zip holds the games with clocks, every model's forecasts, the score tables with intervals, the charts and `check.py`, which recomputes the scores. The games come from the event's Lichess broadcast (CC BY-SA 4.0); the forecasts and scores are CC BY 4.0.
-
-### World Rapid 2026, open: the top 20 finishers' moves
-
-How often the move played was the model's first choice (top 1) or among its first three (top 3), on the 9,841 moves the top 20 finishers played from their 11th move on, in positions with more than one legal move.
-
-| Model | Top 1 ↑ | Top 3 ↑ |
-|---|---:|---:|
-| CHOMP 1.1 | 68.68% (6,759) | 92.38% (9,091) |
-| CHOMP 1 | 68.60% (6,751) | 92.26% (9,079) |
-| ChessDS site model | 68.43% (6,734) | 92.16% (9,069) |
-| Toby 2 Standard, no clocks | 67.62% (6,654) | 91.76% (9,030) |
-| Toby 2 Standard, with clocks | 67.60% (6,653) | 91.91% (9,045) |
-| HumanFish, no clocks | 66.04% (6,499) | 90.81% (8,937) |
-| HumanFish, with clocks | 65.88% (6,483) | 90.87% (8,943) |
-
-Places come from the games: points, then Buchholz cut 1. On top 1, the gaps between CHOMP 1.1, CHOMP 1 and the site model are inside their 95% intervals. [`world-rapid-2026-top20.csv`](https://github.com/ChessDS/chessds-analyses/releases/download/world-rapid-blitz-2026/world-rapid-2026-top20.csv) has the scores with intervals; [`world-rapid-2026-top20.py`](https://github.com/ChessDS/chessds-analyses/releases/download/world-rapid-blitz-2026/world-rapid-2026-top20.py) lists the players and recomputes everything from `world-rapid-2026.zip`.
+Each zip holds the games with clocks, every model's forecasts, the score tables with intervals, the charts and `check.py`, which recomputes the scores. The games come from the event's Lichess broadcast (CC BY-SA 4.0); the forecasts and scores are CC BY 4.0. The [release page](https://github.com/ChessDS/chessds-analyses/releases/tag/world-rapid-blitz-2026) has the tables for each event.
 
 ## AI Chess Championship Qualifiers 2026
 
